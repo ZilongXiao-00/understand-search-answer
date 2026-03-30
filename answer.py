@@ -38,6 +38,9 @@ def understand_query_node(state: SearchState) -> dict:
     if "搜索词：" in response_text:
         search_query = response_text.split("搜索词：")[1].strip()
 
+    display_text = response_text.replace("\n", "  ")
+    print(f"💡 理解阶段: 我理解您的需求：{display_text}")
+
     return {
         "user_query": response_text,
         "search_query": search_query,
@@ -143,7 +146,7 @@ if __name__ == "__main__":
     app = create_search_assistant()
 
     config = {"configurable": {"thread_id": "demo-1"}}
-    query  = "2024年诺贝尔物理学奖得主是谁？"
+    query  = "明天我要去北京，天气怎么样？有合适的景点吗？"
 
     print(f"\n{'='*50}")
     print(f"用户提问：{query}")
