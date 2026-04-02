@@ -1,5 +1,7 @@
 # Understand-Search-Answer
 
+![Understand-Search-Answer Cover](/USA.png)
+
 基于 **LangGraph** 的搜索问答工作流，将复杂任务分解为理解、搜索、回答三个阶段，实现智能化的信息检索与答案生成。
 
 ## 核心思想
